@@ -58,55 +58,42 @@ function Button({ className = "", size = "md", variant = "primary", children, ..
 
 const testSeries = [
   {
-    title: "PHP Practice Tests",
-    description: "Assess your PHP skills with real-world coding challenges and quizzes.",
-    tests: "20+ Tests",
-    duration: "1–2 Hours Each",
+    title: "Prelims Test Series",
+    description: "Simulate the actual UPSC Prelims with full-length tests and CSAT papers.",
+    tests: "40+ Tests",
+    duration: "2 Hours Each",
     icon: FileText,
     features: [
-      "Syntax & Functions",
-      "Database (MySQL) Integration",
-      "Web Application Scenarios",
-      "Project-based Questions"
+      "GS + CSAT Coverage",
+      "All India Ranking",
+      "Detailed Explanations",
+      "Current Affairs Integration"
     ]
   },
   {
-    title: "Java Coding Assessments",
-    description: "Sharpen your Java programming with OOP, algorithms, and application-based tests.",
-    tests: "25+ Tests",
+    title: "Mains Answer Writing",
+    description: "Daily and weekly structured writing practice for GS Papers and Essay.",
+    tests: "100+ Questions",
     duration: "1–2 Hours Each",
     icon: BarChart3,
     features: [
-      "OOP & Inheritance",
-      "Data Structures",
-      "Algorithmic Challenges",
-      "Mini Project Evaluations"
+      "Model Answers",
+      "Faculty Feedback",
+      "Time-bound Practice",
+      "GS & Essay Focused"
     ]
   },
   {
-    title: "C Language Quizzes",
-    description: "Test your C fundamentals, memory management, and problem-solving skills.",
-    tests: "15+ Tests",
-    duration: "1 Hour Each",
+    title: "Interview Mock Sessions",
+    description: "Personalized DAF-based mock interviews with expert panel feedback.",
+    tests: "5+ Mocks",
+    duration: "30–40 min Each",
     icon: Trophy,
     features: [
-      "Pointers & Arrays",
-      "File Handling",
-      "Debugging Exercises",
-      "Logic Building"
-    ]
-  },
-  {
-    title: "Python Skill Checks",
-    description: "Evaluate your Python proficiency with hands-on coding and data tasks.",
-    tests: "30+ Tests",
-    duration: "1–2 Hours Each",
-    icon: Clock,
-    features: [
-      "Syntax & Libraries",
-      "Data Analysis",
-      "Automation Scripts",
-      "Project-based Scenarios"
+      "Realistic Panel Simulation",
+      "DAF-based Questions",
+      "Soft Skills Training",
+      "Recording & Review"
     ]
   }
 ];

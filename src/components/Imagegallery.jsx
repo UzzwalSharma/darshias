@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import React from "react";
 
 const images = [
-  { url: "https://lh3.googleusercontent.com/p/AF1QipP9yQ1Paepx2KFU0U-0Q-w46cj0OkQtnrQWgGaa=s1360-w1360-h1020-rw", title: "Campus Corridor" },
+  { url: "https://lh3.googleusercontent.com/p/AF1QipNzl4nWm7KV6x1XuxqAgs_w5mhzafLQ_aGLVixf=w358-h241-n-k-no", title: "Campus Corridor" },
   { url: "https://lh3.googleusercontent.com/p/AF1QipMRuvwq85MQ6t5FU7stB4Bk6lEZat5WdK_82o5l=s1360-w1360-h1020-rw", title: "Smart Classroom" },
-  { url: "https://lh3.googleusercontent.com/p/AF1QipMRuvwq85MQ6t5FU7stB4Bk6lEZat5WdK_82o5l=s1360-w1360-h1020-rw" },
-  { url: "https://lh3.googleusercontent.com/p/AF1QipP9yQ1Paepx2KFU0U-0Q-w46cj0OkQtnrQWgGaa=s1360-w1360-h1020-rw", title: "Cultural Event" },
+  { url: "https://lh3.googleusercontent.com/p/AF1QipPANGfM_WvT8LZ05pRUgdy1qOBm83vt4Bh5JLxl=s1360-w1360-h1020-rw" },
+  { url: "https://lh3.googleusercontent.com/p/AF1QipPANGfM_WvT8LZ05pRUgdy1qOBm83vt4Bh5JLxl=s1360-w1360-h1020-rw", title: "Cultural Event" },
  
 ];
 
